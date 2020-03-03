@@ -14,6 +14,7 @@ MKS Robin Nano 32Bit Control Board, support Marlin2.0, 3.5 tft touch screen, wif
 - Multiple limit and expansion interfaces
 - Support Nano-firmware-v1.x.x and DIY style Nano-firmware-v2.x.x
 - Support Marlin2.0 firmware
+- Support TF card update firmware
 
 # Board display
 ![MKS Robin Nano](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_Robin_Nano.png)
@@ -29,7 +30,10 @@ MKS Robin Nano 32Bit Control Board, support Marlin2.0, 3.5 tft touch screen, wif
 
 # Firmware
 
-
+# Note
+- MKS Robin Nano power support DC12-24V input,please make sure that the positive and negative poles of the power supply are correct before powering on. otherwise,  the motherboard may be damaged easily.
+- Thank you for using MKS products. If you have any questions during use, please contact us in time and we will work with you to solve it.
+- For more product dynamic information and tutorial materials, you can always follow MKS's Facebook and GitHub and YouTube. Thank you!
 
 
 
