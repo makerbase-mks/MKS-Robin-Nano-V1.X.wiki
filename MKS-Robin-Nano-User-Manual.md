@@ -1,3 +1,7 @@
+# Product introduction
+MKS Robin Nano 32Bit Control Board, support Marlin2.0, 3.5 tft touch screen, wifi Control preview Gcode and so on
+
+# Features
 - ARM® 32-bit Cortex®-M3 CPU STM32F103VET6, 72 MHz maximum frequency
 - Dcin-Dc5v use MP1584EN, 3A, 1.5MHz, 28V Step-Down Converter
 - HOT-BED use HY3403D, parameters is 30V/100A
@@ -10,3 +14,25 @@
 - Multiple limit and expansion interfaces
 - Support Nano-firmware-v1.x.x and DIY style Nano-firmware-v2.x.x
 - Support Marlin2.0 firmware
+
+# Board display
+
+
+# Dimensions
+
+
+# Pin
+
+
+# Board wiring diagram
+
+# Firmware
+
+
+
+
+
+
+
+
+
