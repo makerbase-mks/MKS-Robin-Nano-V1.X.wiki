@@ -22,7 +22,7 @@ MKS Robin Nano 32Bit Control Board, support Marlin2.0, 3.5 tft touch screen, wif
 ![MKS Robin Nano Size](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_Robin_Nano_Size.png)
 
 # Pin
-
+![MKS Robin Nano Pin](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_Robin_Nano_Pin.png)
 
 # Board wiring diagram
 ![MKS Robin Nano Wiring](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_Robin_Nano_Wiring_En.png)
