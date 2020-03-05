@@ -34,7 +34,7 @@ MKS Robin Nano 32Bit Control Board, support Marlin2.0, 3.5 tft touch screen, wif
 - Source code, [Click here](https://github.com/makerbase-mks/MKS-Robin-Nano-Firmware)
 - update firmware: download firmware bin file, and copy bin file to TF card, insert board and reset or repower on, update firmware.
 # Note
-- MKS Robin Nano power support DC12-24V input,please make sure that the positive and negative poles of the power supply are correct before powering on. otherwise,  the motherboard may be damaged easily.
+- Board power support DC12-24V input,please make sure that the positive and negative poles of the power supply are correct before powering on. otherwise,  the motherboard may be damaged easily.
 - Thank you for using MKS products. If you have any questions during use, please contact us in time and we will work with you to solve it.
 - For more product dynamic information and tutorial materials, you can always follow MKS's Facebook and GitHub and YouTube. Thank you!
 ![](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_FGA.png)
