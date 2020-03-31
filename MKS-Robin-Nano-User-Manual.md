@@ -1,5 +1,10 @@
 # Product introduction
 MKS Robin Nano 32Bit Control Board, support Marlin2.0, 3.5 tft touch screen, wifi Control preview Gcode and so on
+MKS Robin Nano use videos for biginners.
+- Part 1: wirings and installation. [click here](https://www.youtube.com/watch?v=d52u0Mss7fI)
+- Part 2: configure the parameters (on TFT & config txt). [click here](https://www.youtube.com/watch?v=_qMahRSUtDY)
+- Part 3: autoleveling and babystep functions. [click here](https://www.youtube.com/watch?v=x03cVE1-gns)
+- Part 4: Power off (print from breakpoint after power off) and breakpoint recovery funtion. [click here](https://www.youtube.com/watch?v=7lRxUCHIppw)
 
 # Features
 - ARM® 32-bit Cortex®-M3 CPU STM32F103VET6, 72 MHz maximum frequency
