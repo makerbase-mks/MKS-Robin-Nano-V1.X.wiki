@@ -15,7 +15,7 @@
 
 - We build firmware and update it to Nano V2 board.
 
-# TS35 screen set current online test
+# TS35 screen set drive current online test
 - MKS TS35 screen set current and set stealthChop mode online
 ![MKS_Robin_Nano_V2_UART_2209_SETCURRENT](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image-V2/MKS_Robin_Nano_V2_UART_2209_SETCURRENT.png)
 ![MKS_Robin_Nano_V2_UART_2209_SETMODE](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image-V2/MKS_Robin_Nano_V2_UART_2209_SETMODE.png)
