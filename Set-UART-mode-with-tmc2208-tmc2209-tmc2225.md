@@ -2,6 +2,7 @@
 - Use a jumper cap to short the SPI / UART side and the third pin. You can also check the silkscreen on the back of the motherboard about the Mode jumper settings
 - Need to use UART mode axis, use jumper cap to connect accordingly
 - We use TMC2209 Uart mode for X Y Z E0 E1 axis, follows：
+(MKS TMC2209, MKS TMC2208, MKS TMC225 plug in to use UART mode directly, the driver module does not need flying wires)
 ![MKS_Robin_Nano_V2_UART](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image-V2/MKS_Robin_Nano_V2_UART.png)
 
 # Marlin firmware setting
