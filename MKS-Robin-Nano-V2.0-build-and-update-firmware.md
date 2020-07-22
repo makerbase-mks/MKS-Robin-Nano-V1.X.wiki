@@ -24,6 +24,9 @@
 - MKS TS35 display update firmware progress
 ![10_UPDATING](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image-V2/10_UPDATING.png)
 
+# Update Fonts and Images
+If you found there was just few blank buttons displayed, it is necessary to update the fonts and images for display. When you download the firmware, there should be fonts and images inside it:https://github.com/makerbase-mks/Mks-Robin-Nano-Marlin2.0-Firmware/tree/master/Firmware, copy the folders of "mks_font" and "mks_pic" to the TF card , insert to the mainboard and reboot , it will update automatically.
+
 # Note
 - Thank you for using MKS products. If you have any questions during use, please contact us in time and we will work with you to solve it.
 - For more product dynamic information and tutorial materials, you can always follow MKS's Facebook and GitHub and YouTube. Thank you!
