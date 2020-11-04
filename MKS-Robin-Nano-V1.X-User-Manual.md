@@ -1,7 +1,7 @@
 # Product introduction
-MKS Robin Nano 32Bit Control Board, support Marlin2.0, 3.5 tft touch screen, wifi Control preview Gcode and so on
+MKS Robin Nano V1.x 32Bit Control Board, support Marlin2.0, 3.5 tft touch screen, wifi Control preview Gcode and so on
 
-MKS Robin Nano use videos for biginners.
+MKS Robin Nano V1.x use videos for biginners.
 - Part 1: wirings and installation. [click here](https://www.youtube.com/watch?v=d52u0Mss7fI)
 - Part 2: configure the parameters (on TFT & config txt). [click here](https://www.youtube.com/watch?v=_qMahRSUtDY)
 - Part 3: autoleveling and babystep functions. [click here](https://www.youtube.com/watch?v=x03cVE1-gns)
@@ -23,16 +23,16 @@ MKS Robin Nano use videos for biginners.
 - Support TF card update firmware
 
 # Board display
-![MKS Robin Nano](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_Robin_Nano.png)
+![MKS Robin Nano V1.x](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_Robin_Nano.png)
 
 # Dimensions
-![MKS Robin Nano Size](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_Robin_Nano_Size.png)
+![MKS Robin Nano V1.x Size](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_Robin_Nano_Size.png)
 
 # Pin
-![MKS Robin Nano Pin](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_Robin_Nano_Pin.png)
+![MKS Robin Nano V1.x Pin](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_Robin_Nano_Pin.png)
 
 # Board wiring diagram
-![MKS Robin Nano Wiring](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_Robin_Nano_Wiring_En.png)
+![MKS Robin Nano V1.x Wiring](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_Robin_Nano_Wiring_En.png)
 
 # Firmware
 - Nano-firmware-v1.x.x bin file, [Click here](https://github.com/makerbase-mks/MKS-Robin-Nano/tree/master/Nano%20firmware%20v1.x.x)
