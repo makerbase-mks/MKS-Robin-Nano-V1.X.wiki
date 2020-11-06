@@ -1,0 +1,10 @@
+# Video Tutorials
+  - [MKS Robin Nano: The latest firmware V2.0.0 for Robin Nano is released!](https://www.youtube.com/watch?v=Nv3Zgs8XUt4)
+  - [MKS Robin Nano using videos for beginners (Part 1): Wiring and printer installation](https://www.youtube.com/watch?v=d52u0Mss7fI)
+  - [MKS Robin Nano using videos for beginners (Part 2): Configure the parameters (on TFT & config txt)](https://www.youtube.com/watch?v=_qMahRSUtDY)
+  - [MKS Robin Nano using videos for beginners (Part 3): Autoleveling and babystep functions](https://www.youtube.com/watch?v=x03cVE1-gns)
+  - [MKS Robin Nano using videos for beginners (Part 4): Power off and breakpoint recovery funtion.](https://www.youtube.com/watch?v=7lRxUCHIppw)
+  - [How to fix protection diode burned out due to reverse connection of power supply](https://www.youtube.com/watch?v=mdGMP8ABcgs)
+  - [How to use UART mode on MKS Robin Nano V1.2](https://www.youtube.com/watch?v=7ShcFKXrVHo)
+  - [3D Touch bltouch tutorial with MKS Robin Nano V1.X](https://www.youtube.com/watch?v=rhvEH_DBLtg)
+  - [Material detection module MKS FES work with MKS Robin Nano](https://www.youtube.com/watch?v=eubfvnOriuk)
