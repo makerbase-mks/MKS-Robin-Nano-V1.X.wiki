@@ -27,7 +27,7 @@
   - [MKS PWC](MKS_PWC)
   - [MKS UPS](MKS_UPS)
   - [MKS FES](MKS_FES)
-- Video Tutorials
+- [Video Tutorials](Video_Tutorials)
 - [Edward Braiman's Video](Edward_Tutorials)
 - FAQ
 - Extended use
