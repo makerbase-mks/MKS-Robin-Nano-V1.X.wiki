@@ -1,5 +1,8 @@
 # Welcome to the MKS-Robin-Nano-V1.x wiki!
 
+- **We recommend you to use MKS Robin Nano V2 version，becuase it has more interface, for example, TMC UART and SPI mode**
+- How buy the [MKS Robin Nano V2](https://www.aliexpress.com/item/4001185795620.html)
+
 # Brief introduction
 ```
    MKS Robin Nano is a powerful 32-bit 3D printer control board with STM32F103VET6. 
